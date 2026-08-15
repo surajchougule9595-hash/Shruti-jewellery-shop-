@@ -1,0 +1,243 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shruti Jewellery Shop</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff8f0;
+  color: #4b2600;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #b8860b, #ffd700, #b8860b);
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 38px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+/* NAVIGATION */
+nav {
+  background: #4b2600;
+  text-align: center;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h2 {
+  font-size: 32px;
+  color: #a66a00;
+}
+
+.hero p {
+  font-size: 19px;
+}
+
+/* SCROLLING JEWELLERY */
+.scroll-box {
+  overflow-x: auto;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  scroll-snap-type: x mandatory;
+}
+
+.card {
+  min-width: 260px;
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px #999;
+  scroll-snap-align: start;
+}
+
+.card img {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 {
+  color: #a66a00;
+}
+
+/* SECTIONS */
+section {
+  padding: 30px 15px;
+}
+
+section h2 {
+  text-align: center;
+  color: #a66a00;
+  font-size: 30px;
+}
+
+/* CONTACT */
+.contact {
+  background: #fff0d0;
+  text-align: center;
+  padding: 35px;
+}
+
+.contact p {
+  font-size: 19px;
+}
+
+/* FOOTER */
+footer {
+  background: #4b2600;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>💎 SHRUTI JEWELLERY SHOP 💎</h1>
+  <p>Beautiful Jewellery • Beautiful You</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#jewellery">Jewellery</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+  <h2>Welcome to Shruti Jewellery Shop</h2>
+  <p>
+    सुंदर आणि आकर्षक Jewellery चा सुंदर संग्रह.
+  </p>
+</section>
+
+<section id="jewellery">
+
+<h2>✨ Our Jewellery Collection ✨</h2>
+
+<div class="scroll-box">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=500&q=80"
+         alt="Gold necklace">
+    <h3>Gold Necklace</h3>
+    <p>Beautiful Necklace</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=500&q=80"
+         alt="Gold earrings">
+    <h3>Earrings</h3>
+    <p>Stylish Earrings</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=500&q=80"
+         alt="Jewellery ring">
+    <h3>Rings</h3>
+    <p>Beautiful Rings</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=80"
+         alt="Gold bracelet">
+    <h3>Bracelets</h3>
+    <p>Elegant Bracelets</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=500&q=80"
+         alt="Jewellery bangles">
+    <h3>Bangles</h3>
+    <p>Beautiful Bangles</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1598560917505-59a3ad559071?auto=format&fit=crop&w=500&q=80"
+         alt="Jewellery pendant">
+    <h3>Pendants</h3>
+    <p>Stylish Pendants</p>
+  </div>
+
+</div>
+
+<p style="text-align:center;">
+  👉 Jewellery images डावीकडे-उजवीकडे swipe करा.
+</p>
+
+</section>
+
+<section id="about">
+
+<h2>💖 About Shruti Jewellery Shop</h2>
+
+<p style="text-align:center; font-size:18px;">
+  Shruti Jewellery Shop मध्ये सुंदर आणि आकर्षक Jewellery
+  उपलब्ध आहे. तुमच्या खास प्रसंगासाठी योग्य Jewellery निवडा.
+</p>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>📞 Contact Us</h2>
+
+<p><b>Shop Name:</b> Shruti Jewellery Shop</p>
+
+<p><b>📱 Contact No:</b> 9876543210</p>
+
+<p><b>📍 Address:</b> Main Market, Sangli, Maharashtra</p>
+
+<p><b>🕘 Opening Time:</b> 10:00 AM - 8:00 PM</p>
+
+</section>
+
+<footer>
+  <p>© 2026 Shruti Jewellery Shop</p>
+  <p>Made with ❤️</p>
+</footer>
+
+</body>
+</html>
+```
